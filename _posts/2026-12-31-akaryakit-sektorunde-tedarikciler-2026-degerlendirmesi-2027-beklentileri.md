@@ -2,7 +2,7 @@
 title: "Akaryakıt Sektöründe Tedarikçiler: 2026 Değerlendirmesi ve 2027 Beklentileri"
 layout: single
 author_profile: true
-date: 2026-12-31 00:01:00 +0300
+date: 2026-12-31 12:00:00 +0300
 categories: ["Enerji", "İş Geliştirme"]
 tags: ["Akaryakıt Sektörü", "Tedarik Zinciri", "UTTS", "İstasyon Ekipmanları", "Satış", "İş Geliştirme"]
 excerpt: "Akaryakıt sektörüne tedarikçi tarafından bir bakış: 2026’da sistem uyumluluğu, işletme sürekliliği ve toplam kullanım maliyeti; 2027’de seçici yatırımlar, bakım, servis ve müşteriye sağlanan değer."
